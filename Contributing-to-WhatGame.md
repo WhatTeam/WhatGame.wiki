@@ -1,6 +1,6 @@
 ## Reporting bugs
 
-To report bugs, please use the [Issue Tracker](https://github.com/cocos2d/cocos2d-x/issues)
+To report bugs, please use the [Issue Tracker](https://github.com/WhatTeam/WhatGame/issues)
 
 Steps to report a bug:
 * Open the [url](https://github.com/WhatTeam/WhatGame/issues/new)
